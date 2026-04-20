@@ -6,7 +6,8 @@
 ꣑୧
 
 
-<img width="1920" height="3711" alt="1000009913" src="https://github.com/user-attachments/assets/0eb5e78c-804e-4c7b-8245-45b12a4abd6e" />
+<img width="736" height="736" alt="1000009919" src="https://github.com/user-attachments/assets/6c99d0e0-9bc9-4116-8eae-e8bc5aa69ef9" />
+
 
 <div align="center">
 𓂃  ﹒ ⠀  ᛝ⠀⠀lucien / luke⠀⠀｡⠀♡　　 𝜗℘    .     minor  ﹒  
